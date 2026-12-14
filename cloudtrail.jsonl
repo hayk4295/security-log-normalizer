@@ -1,0 +1,1 @@
+{"eventTime":"2026-01-01T00:01:20Z","eventID":"demo-ct-01","eventSource":"s3.amazonaws.com","eventName":"ListBuckets","userIdentity":{"type":"AssumedRole","principalId":"fictional-user"}}
